@@ -6,15 +6,17 @@ using namespace std;
 int main() {
     srand(time(0));
 
-    const int real = rand() % 100 + 1;
+    const int difficulty = 4;
+    const int number = rand() % (10 * difficulty);
+
     int guess;
 
     cout << "Guess the number: ";
     cin >> guess;
-    if (guess == real) {
+    if (guess == number) {
         cout << "You win!" << endl;
     } else {
-        cout << "You lose by " << real - guess << endl;
+        cout << "You lose by " << number - guess << endl;
     }
 
 }
